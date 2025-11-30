@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZNU Flights | Safety Management System</title>
+  <style>
+    :root {
+      --primary: #065f2b;              /* main green */
+      --primary-light: #0b8f3a;        /* lighter green */
+      --accent: #79d65c;               /* accent green */
+      --bg: #f2faf4;                   /* light greenish background */
+      --gradient: linear-gradient(135deg, #04401f, #0b8f3a);
+    }
+    * { box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 0; background: var(--bg); color: #222; }
+    header {
+      background: var(--gradient);
+      color: white;
+      padding: 60px 20px 80px;
+      text-align: center;
+      position: relative;
+    }
+    header h1 { margin: 0; font-size: 2.4rem; font-weight: 700; letter-spacing: 1px; }
+    header p { margin: 10px 0 0; opacity: 0.9; font-size: 1.1rem; }
+    nav {
+      background: white;
+      padding: 14px 10px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+    }
+    nav a {
+      color: var(--primary);
+      margin: 0 14px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+    nav a:hover { color: var(--accent); transform: translateY(-2px); }
+    .container { max-width: 1150px; margin: auto; padding: 0 18px 40px; }
+    .card {
+      background: white;
+      margin-top: 30px;
+      padding: 28px 24px;
+      border-radius: 14px;
+      box-shadow: 0 5px 14px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+    .card:hover { box-shadow: 0 8px 20px rgba(0,0,0,0.12); }
+    h2 { color: var(--primary); margin-top: 0; font-size: 1.9rem; }
+    h3 { color: var(--primary-light); font-size: 1.2rem; }
+    ul { padding-left: 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 16px; }
+    .mini-card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+      transition: 0.3s;
+    }
+    .mini-card:hover { transform: translateY(-4px); box-shadow: 0 4px 18px rgba(0,0,0,0.1); }
+    .hero-badge { background: rgba(255,255,255,0.15); padding: 8px 18px; border-radius: 999px; margin-top: 18px; font-size: 0.85rem; letter-spacing: 1px; display: inline-block; }
+    .badge-pill { display: inline-block; padding: 5px 14px; border-radius: 999px; background: #e0f7e9; color: #0b5f2d; font-size: 0.8rem; margin: 6px 4px 0 0; }
+    .fleet-table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 0.95rem; }
+    .fleet-table th, .fleet-table td { padding: 10px; border-bottom: 1px solid #e5e8ef; }
+    .fleet-table th { background: #e1f3e6; }
+    footer {
+      background: #04401f; /* dark green instead of dark blue */
+      color: white;
+      text-align: center;
+      padding: 18px;
+      font-size: 0.9rem;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header id="home">
+    <h1>ZNU Flights</h1>
+    <p>Safety Management System (SMS) – Managed by Mahmoud Abdelfadil</p>
+    <div class="hero-badge">ICAO Annex 19 Aligned • Just Culture • Data-Driven Safety</div>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#sms">SMS Overview</a>
+    <a href="#about">About ZNU Flights</a>
+    <a href="#fleet">Our Fleet</a>
+    <a href="#careers">Careers</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+    <section class="card" id="sms">
+      <h2>Safety Management System Overview</h2>
+      <p>ZNU Flights operates a modern, integrated Safety Management System that combines international best practice with our own operational experience. Our SMS is built around four pillars: Safety Policy, Risk Management, Safety Assurance, and Safety Promotion.</p>
+      <div class="grid">
+        <div class="mini-card">
+          <h3>Safety Policy & Objectives</h3>
+          <ul>
+            <li>Clear safety accountability from CEO to front line.</li>
+            <li>Just Culture that supports open reporting.</li>
+            <li>Compliance with ICAO Annex 19 and state regulations.</li>
+            <li>Measurable Safety Performance Indicators (SPIs).</li>
+          </ul>
+          <span class="tag">Policy & Governance</span>
+        </div>
+        <div class="mini-card">
+          <h3>Safety Risk Management</h3>
+          <ul>
+            <li>Voluntary & mandatory hazard reporting tools.</li>
+            <li>5×5 risk matrix for severity & likelihood.</li>
+            <li>FOQA/FDM, LOSA, and ramp audits.</li>
+            <li>Controls designed to keep risk ALARP.</li>
+          </ul>
+          <span class="tag">Risk Controls</span>
+        </div>
+        <div class="mini-card">
+          <h3>Safety Assurance</h3>
+          <ul>
+            <li>Data-driven monitoring of safety performance.</li>
+            <li>Investigations using Root Cause & HFACS.</li>
+            <li>Regular internal, IOSA & regulatory audits.</li>
+            <li>Formal Management of Change (MOC) process.</li>
+          </ul>
+          <span class="tag">Performance Check</span>
+        </div>
+        <div class="mini-card">
+          <h3>Safety Promotion & ERP</h3>
+          <ul>
+            <li>SMS & CRM training for all functions.</li>
+            <li>Safety briefings, bulletins & campaigns.</li>
+            <li>Emergency Response Plan for coordinated action.</li>
+            <li>Post-event reviews for continuous improvement.</li>
+          </ul>
+          <span class="tag">Culture & Response</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="about">
+      <h2>About ZNU Flights</h2>
+      <p>ZNU Flights is dedicated to safe, reliable and efficient air transport. Our mission is to connect people and places while maintaining the highest standards of aviation safety and customer care.</p>
+      <div class="grid">
+        <div class="mini-card">
+          <h3>Our Mission</h3>
+          <p>To operate every flight safely, on time, and with excellent service, while continuously improving our systems, training, and technology.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Our Values</h3>
+          <ul>
+            <li>Safety first, always.</li>
+            <li>Integrity in every decision.</li>
+            <li>Respect for customers and colleagues.</li>
+            <li>Learning and continuous improvement.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="fleet">
+      <h2>Our Fleet & Operations</h2>
+      <p>ZNU Flights operates a modern, efficient fleet designed to meet regional and international route requirements while supporting our safety and environmental goals.</p>
+      <table class="fleet-table">
+        <thead>
+          <tr>
+            <th>Aircraft Type</th>
+            <th>Role</th>
+            <th>Key Features</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Narrow-body Jet</td>
+            <td>Short to Medium Haul</td>
+            <td>Modern avionics, fuel efficient, ideal for regional routes.</td>
+          </tr>
+          <tr>
+            <td>Wide-body Jet</td>
+            <td>Long Haul</td>
+            <td>Long-range capability, advanced safety & comfort systems.</td>
+          </tr>
+          <tr>
+            <td>Cargo Variant</td>
+            <td>Cargo Operations</td>
+            <td>Optimized for safe, secure air freight operations.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="margin-top:10px;font-size:0.9rem;opacity:0.9;">All aircraft are maintained under an approved maintenance program and monitored through our Safety Management and Quality systems.</p>
+    </section>
+
+    <section class="card" id="careers">
+      <h2>Careers at ZNU Flights</h2>
+      <p>We look for safety-minded professionals who want to grow in a learning-focused airline environment.</p>
+      <div class="grid">
+        <div class="mini-card">
+          <h3>Flight Operations</h3>
+          <p>Pilots, dispatchers and operations controllers, all trained and supported within our SMS and CRM frameworks.</p>
+          <span class="badge-pill">Pilot Pathways</span>
+          <span class="badge-pill">Dispatch & OCC</span>
+        </div>
+        <div class="mini-card">
+          <h3>Engineering & Maintenance</h3>
+          <p>Licensed engineers, technicians and planners working under approved procedures with strong Human Factors focus.</p>
+          <span class="badge-pill">Part-145 Culture</span>
+          <span class="badge-pill">HF & SMS Training</span>
+        </div>
+        <div class="mini-card">
+          <h3>Ground & Customer Service</h3>
+          <p>Ramp, check-in and customer service teams trained in safety, security and service excellence.</p>
+          <span class="badge-pill">Ramp Safety</span>
+          <span class="badge-pill">Customer Care</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="contact">
+      <h2>Contact & Safety Reporting</h2>
+      <p>If you have questions about our Safety Management System or wish to report a safety concern, please use one of the channels below.</p>
+      <div class="contact-grid">
+        <div class="mini-card contact-item">
+          <strong>Safety Department – Mahmoud Abdelfadil</strong>
+          <span>Email:</span>
+          <p>sms@safety.znuflights.com (example)</p>
+          <span>Purpose:</span>
+          <p>Internal & external safety-related communication.</p>
+        </div>
+        <div class="mini-card contact-item">
+          <strong>Voluntary Safety Reporting</strong>
+          <p>Accessible to all ZNU Flights staff via the internal safety portal. Reports are handled under Just Culture principles.</p>
+        </div>
+        <div class="mini-card contact-item">
+          <strong>General Enquiries</strong>
+          <p>For non-safety questions about ZNU Flights operations, routes or careers, please contact our customer support channels.</p>
+        </div>
+      </div>
+      <p style="margin-top:14px;font-size:0.9rem;opacity:0.9;">Note: This website section is for information and training purposes and does not replace official regulatory reporting channels.</p>
+    </section>
+  </div>
+
+  <footer>
+    <p>ZNU Flights © 2025 — Managed by Mahmoud Abdelfadil &mdash; Safety Above All</p>
+  </footer>
+</body>
+</html>
